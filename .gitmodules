@@ -2,3 +2,7 @@
 	path = ocpde
 	url = https://github.com/tianyouzeng/ocpde.git
 	branch = main
+[submodule "ocpde_dl"]
+	path = ocpde_dl
+	url = https://github.com/yuehangrui/ocpde_dl
+	branch = main
